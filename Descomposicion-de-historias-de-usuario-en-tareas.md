@@ -7,8 +7,9 @@
 6. Yo como jugador quiero que aumente la dificultad de los obstáculos por cada iteración nueva para que así sea más entretenido.
 7. Yo como jugador quiero que siempre tenga al menos una ruta para así poder ganar.
 8. Yo como jugador quiero que mis generaciones de gladiadores mejoren para que en algún momento ganen.
-9. Yo como jugador quiero que mis gladiadores tengan características para que así sea mas real .
-10. Yo como jugador quiero que se me muestre un grafico con el avance genético por generaciones para así estar al pendiente de que van mejorando.
+9. Yo como jugador quiero que mis gladiadores tengan características para que así sea mas real.
+10. Yo como jugador quiero que se me muestra los atributos de los dos gladiadores seleccionados para ver que es lo bueno de cada uno y poder saber porque llego mas lejos.
+11. Yo como jugador quiero que se me muestre un grafico con el avance genético por generaciones para así estar al pendiente de que van mejorando.
 
 # Tarea a partir de la historia de usuario
 
@@ -40,7 +41,8 @@
 * Aplicar mutacion e inversion para que exista un cambio en los gladiadores.
 ###  Historia 9
 * Crear atributos de los gladiadores.
-* Visualizar los atributos.
 * Variar los atributos de acuerdo a la generacion.
 ###  Historia 10
+* Visualizacion de los atributos.
+###  Historia 11
 * Graficar la evolucion de los gladiadores.
