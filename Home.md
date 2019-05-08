@@ -7,5 +7,5 @@
 ## Estudiantes:
 ## Mario Araya 2018319178
 ## Maria Zamora 2018026607
-## Mariana Vargas 2018
+## Mariana Vargas 2018086985
 ## Wajib Zaglul 2018099304
