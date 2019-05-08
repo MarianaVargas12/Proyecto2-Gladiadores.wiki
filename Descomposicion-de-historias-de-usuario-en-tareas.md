@@ -10,7 +10,8 @@
 9. Yo como jugador quiero que mis gladiadores tengan características para que así sea mas real .
 10. Yo como jugador quiero que se me muestre un grafico con el avance genético por generaciones para así estar al pendiente de que van mejorando.
 
-# Tarea a partir de la historia de usuario 
+# Tarea a partir de la historia de usuario
+
 ###  Historia 1
 * Hacer matriz de cuadros.
 * Zona de intimidacion.
@@ -24,13 +25,22 @@
 * Graficar a cada gladiador con su respectivo metodo de busqueda.
 ###  Historia 4
 * Crear torres que dificulten el camino.
-* Crear obstáculos en la zona de intimidación, aleatoriamente.
+* Colocar torres en posiciones aleatorias en el tablero
 ###  Historia 5
-* Crear tipos de torres y tipos de flechas.
-* Asignar de forma aleatoria torres al tablero
+* Crear tipos de torres y tipos de flechas que aumenten la dificultad del juego.
+* Asignar de forma aleatoria el tipo de torre y flecha.
 ###  Historia 6
-* 
+* Crear la funcion que mueva las torres.
+* Cambiar la posicion de las torres cada 3 iteraciones.
 ###  Historia 7
+* Asegurarse que se encuentre una ruta.
+* Mover las torres en caso de que impidan el paso total del gladiador.
 ###  Historia 8
+* Mejorar las generaciones a partir de los gladiadores con mejor fitness.
+* Aplicar mutacion e inversion para que exista un cambio en los gladiadores.
 ###  Historia 9
+* Crear atributos de los gladiadores.
+* Visualizar los atributos.
+* Variar los atributos de acuerdo a la generacion.
 ###  Historia 10
+* Graficar la evolucion de los gladiadores.
