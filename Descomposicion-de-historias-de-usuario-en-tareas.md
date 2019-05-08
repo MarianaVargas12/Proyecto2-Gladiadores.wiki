@@ -9,3 +9,28 @@
 8. Yo como jugador quiero que mis generaciones de gladiadores mejoren para que en algún momento ganen.
 9. Yo como jugador quiero que mis gladiadores tengan características para que así sea mas real .
 10. Yo como jugador quiero que se me muestre un grafico con el avance genético por generaciones para así estar al pendiente de que van mejorando.
+
+# Tarea a partir de la historia de usuario 
+###  Historia 1
+* Hacer matriz de cuadros.
+* Zona de intimidacion.
+* Graficar la matriz.
+* Graficar torres.
+###  Historia 2
+* Crear 2 poblaciones mínimo.
+* Ver 2 gladiadores a la vez en la zona de intimidacion.
+###  Historia 3
+* Algoritmos pathfinding A* y backtracking.
+* Graficar a cada gladiador con su respectivo metodo de busqueda.
+###  Historia 4
+* Crear torres que dificulten el camino.
+* Crear obstáculos en la zona de intimidación, aleatoriamente.
+###  Historia 5
+* Crear tipos de torres y tipos de flechas.
+* Asignar de forma aleatoria torres al tablero
+###  Historia 6
+* 
+###  Historia 7
+###  Historia 8
+###  Historia 9
+###  Historia 10
